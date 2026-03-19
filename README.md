@@ -12,4 +12,4 @@ variaveis :
 ```py
 import pandas is pd
 ```
-
+[lincença](license.txt)
